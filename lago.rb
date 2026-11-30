@@ -5,13 +5,13 @@
 class Lago < Formula
   desc "Official CLI for the Lago billing platform"
   homepage "https://getlago.com"
-  version "1.2.0"
+  version "1.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/getlago/lago-cli/releases/download/v1.2.0/lago_1.2.0_darwin_amd64.tar.gz"
-      sha256 "56c99df88d8348979e7be477a2c7df5c6f5c4d2dc9c7e7841212ef98b46d9bed"
+      url "https://github.com/getlago/lago-cli/releases/download/v1.2.1/lago_1.2.1_darwin_amd64.tar.gz"
+      sha256 "49b65bed7a3fbcddf2ead425faaac8fb6517226b7fcde2e49deb1728e50aa7a2"
 
       define_method(:install) do
         bin.install "lago"
@@ -22,8 +22,8 @@ class Lago < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/getlago/lago-cli/releases/download/v1.2.0/lago_1.2.0_darwin_arm64.tar.gz"
-      sha256 "da560e597f87e047bcac12d8e82d17d73294ace1696d3476f0a212a3b9dd4968"
+      url "https://github.com/getlago/lago-cli/releases/download/v1.2.1/lago_1.2.1_darwin_arm64.tar.gz"
+      sha256 "f398712a45e8a90af311a26b8af372e8e0944a3f9896dd0a5ec077aad8e09588"
 
       define_method(:install) do
         bin.install "lago"
@@ -37,8 +37,8 @@ class Lago < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getlago/lago-cli/releases/download/v1.2.0/lago_1.2.0_linux_amd64.tar.gz"
-      sha256 "efe9747888233502fc9e5fc28a792a5288d8e215bb42a87c51f97e94729f3700"
+      url "https://github.com/getlago/lago-cli/releases/download/v1.2.1/lago_1.2.1_linux_amd64.tar.gz"
+      sha256 "d495cdf244361c373d35556f7af24255d24b2f859379f2ca37ea652a167e2c62"
       define_method(:install) do
         bin.install "lago"
         man1.install "man/lago.1"
@@ -48,8 +48,8 @@ class Lago < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getlago/lago-cli/releases/download/v1.2.0/lago_1.2.0_linux_arm64.tar.gz"
-      sha256 "cd5c5898a710775df7339ab68bb2f51ed75b69825103567f909bb25914adc907"
+      url "https://github.com/getlago/lago-cli/releases/download/v1.2.1/lago_1.2.1_linux_arm64.tar.gz"
+      sha256 "d4bcdd328c6b5d538d32605fa461581ab132c08a2cc2732fb8f9079d05789898"
       define_method(:install) do
         bin.install "lago"
         man1.install "man/lago.1"
